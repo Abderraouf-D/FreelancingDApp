@@ -1,0 +1,31 @@
+{
+  "name": "blockchain-based-freelancing-platform",
+  "version": "1.0.0",
+  "description": "This repository contains a smart contract designed to implement the core logic of a freelancing platform using Solidity. Additionally, it includes a JavaScript script utilizing the Web3.js library to interact with the deployed smart contract on the Sepolia test network.",
+  "main": "ContractABI.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zakiheb0016/Blockchain-based-Freelancing-platform.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/zakiheb0016/Blockchain-based-Freelancing-platform/issues"
+  },
+  "homepage": "https://github.com/zakiheb0016/Blockchain-based-Freelancing-platform#readme",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^6.1.0",
+    "autoprefixer": "^10.4.23",
+    "hardhat": "^2.22.0",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^4.1.18"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3"
+  }
+}
